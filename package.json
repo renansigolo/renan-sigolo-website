@@ -3,11 +3,11 @@
   "version": "2.5.0",
   "private": true,
   "homepage": "https://renansigolo.com",
-  "author": "Renan Sigolo <renan.sigolo@gmail.com>",
   "bugs": {
     "url": "https://github.com/renansigolo/renan-sigolo-website/issues",
     "email": "renan.sigolo@gmail.com"
   },
+  "author": "Renan Sigolo <renan.sigolo@gmail.com>",
   "repository": {
     "type": "git",
     "url": "https://github.com/renansigolo/renan-sigolo-website.git"
@@ -20,38 +20,38 @@
     "cy:run": "cypress run",
     "dev": "astro dev",
     "fix": "npm run lint -- --fix",
-    "format": "prettier '**/*' --write --ignore-unknown",
+    "fmt": "oxfmt",
     "lint": "eslint 'src/**/*.{js,astro}'",
     "postinstall": "scripts/setup-hooks.sh",
     "postversion": "git push && git push --tags",
     "preview": "npm run build && astro preview --host",
     "start": "astro dev",
-    "test:watch": "concurrently -k npm:dev npm:cy:open",
-    "test": "concurrently -k npm:preview npm:cy:run"
+    "test": "concurrently -k npm:preview npm:cy:run",
+    "test:watch": "concurrently -k npm:dev npm:cy:open"
   },
   "dependencies": {
-    "@astrojs/partytown": "2.1.8",
+    "@astrojs/image-napi": "0.1.0",
+    "@astrojs/partytown": "2.1.9",
     "@vercel/analytics": "2.0.1",
-    "astro": "7.3.5",
+    "astro": "7.5.2",
     "astro-icon": "1.2.0",
     "modern-normalize": "3.0.1"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.10",
-    "@astrojs/sitemap": "3.7.4",
-    "@commitlint/cli": "21.2.3",
-    "@commitlint/config-conventional": "21.2.3",
-    "concurrently": "10.0.5",
-    "cypress": "16.1.1",
-    "eslint": "10.11.0",
-    "eslint-plugin-astro": "3.2.1",
-    "prettier": "3.9.9",
-    "prettier-plugin-astro": "1.1.0",
-    "sharp": "0.35.5",
+    "@astrojs/check": "0.9.12",
+    "@astrojs/sitemap": "3.7.8",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "concurrently": "10.1.0",
+    "cypress": "16.6.0",
+    "eslint": "10.17.0",
+    "eslint-plugin-astro": "3.2.3",
+    "oxfmt": "0.83.0",
+    "sharp": "0.35.6",
     "typescript": "6.0.3"
   },
   "engines": {
-    "node": "^26.3.1",
-    "npm": ">=12.0.0"
+    "node": "^26.14.0",
+    "npm": ">=11.21.3"
   }
 }

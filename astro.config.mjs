@@ -1,3 +1,4 @@
+import { napiImageService } from "@astrojs/image-napi";
 import partytown from "@astrojs/partytown";
 import sitemap from "@astrojs/sitemap";
 import icon from "astro-icon";
@@ -8,6 +9,9 @@ export default defineConfig({
   site: "https://renansigolo.com",
   security: {
     csp: true,
+  },
+  image: {
+    service: napiImageService(),
   },
   integrations: [
     sitemap(),
